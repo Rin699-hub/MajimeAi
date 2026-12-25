@@ -10,7 +10,7 @@ const SYSTEM_PROMPTS: Record<string, string> = {
 
 const MODELS = [
   'gemini-4-hydrogen',
-  'gemini-2.5-flash',
+  'gemini-3-flash',
 ];
 
 const isAgreeQuestion = (text: string) =>
